@@ -76,13 +76,27 @@ class Abdullah:
 
 ---
 
+### 🚀 Projects
+
+**[Developer Technology Trends: Stack Overflow 2024 Developer Survey (Subset)](https://github.com/Abdullah-Mustafa-git/IBM-data-analyst-capstone)** &nbsp;·&nbsp; [📊 Live dashboard](https://datastudio.google.com/reporting/5dd14476-8607-4c01-9c05-dbb2dd55c58c)
+
+My IBM Data Analyst capstone. I collected data through APIs and web scraping, cleaned about 18,800 survey responses, and built a three-tab Looker Studio dashboard on which technologies developers use today and want to learn next.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
+
+**Findings:** JavaScript and SQL lead; TypeScript, Go and Rust are rising; PostgreSQL is the top database now and next year.
+
+---
+
 ### 🌱 Currently
 
 - 📊 Learning **Power BI**: data modeling, DAX, and interactive dashboards
 - 🛠️ Building **portfolio projects** that take real datasets from raw to insight
 - 🗄️ Sharpening my SQL and Pandas skills along the way
 
-> Projects will be added here as I finish them.
+> More projects will be added here as I finish them.
 
 ---
 
