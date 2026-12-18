@@ -1,16 +1,98 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Abdullah-Mustafa-git/Abdullah-Mustafa-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:3fa7a0&height=170&section=header&text=Abdullah%20Mustafa&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Data%20Analyst&descSize=18&descAlignY=60" width="100%" />
 
-Here are some ideas to get you started:
+**`raw data  →  clean  →  analyze  →  visualize  →  insight`**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Cairo, Egypt &nbsp;·&nbsp; 🎓 CS Graduate, Ain Shams University &nbsp;·&nbsp; 🌍 Arabic (native) · English (advanced)
+
+</div>
+
+---
+
+### 👋 Hello
+
+I turn messy data into clear answers. I'm a Computer Science graduate with hands-on experience handling real operational data, now building a solid foundation in data analytics through **IBM** and **Microsoft** programs. I enjoy the unglamorous but important part of analysis: making data accurate, organised, and easy to understand.
+
+```python
+class Abdullah:
+    role       = "Data Analyst"
+    location   = "Cairo, Egypt"
+    education  = "B.Sc. Computer Science, Ain Shams University"
+    toolkit    = ["Python", "SQL", "Excel", "Looker Studio", "IBM Cognos Analytics"]
+    learning   = ["Power BI", "DAX"]
+
+    def mission(self):
+        return "Turn raw data into decisions people can trust"
+```
+
+---
+
+### 🧰 Toolbox
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white)
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![IBM Cognos](https://img.shields.io/badge/IBM%20Cognos%20Analytics-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+
+
+</div>
+
+| | |
+|---|---|
+| 📊 **Analysis** | Pivot Tables, VLOOKUP, Data Validation, Charts & Operational Reports |
+| 🐍 **Python** | Pandas, NumPy, Matplotlib, REST APIs, Web Scraping, OOP |
+| 🗄️ **SQL** | Joins, Views, Functions, Stored Procedures, ACID Transactions |
+| 📈 **Visualization** | Power BI *(learning)*, IBM Cognos, Google Looker Studio |
+| ✅ **Quality** | Data validation, quality checking, accuracy under deadlines |
+
+---
+
+### 💼 Experience
+
+**Data Entry Assistant · ANNAH HARIRI** *(Textile)* &nbsp;|&nbsp; *Sep 2024 – Jan 2025*
+
+- Validated and managed large operational datasets for inventory and material records
+- Maintained product and supplier databases with strict confidentiality
+- Turned raw data into daily reports that supported logistics and workflow decisions
+
+---
+
+### 🎓 Learning Path
+
+- 🏅 **IBM Data Analyst Professional Certificate**
+- 📗 Excel Basics for Data Analysis *(IBM)*
+- 🐍 Python for Data Science, AI & Development *(IBM)*
+- 🗃️ Databases and SQL for Data Science with Python *(IBM)*
+- 📊 Data Visualization and Dashboards with Excel, Cognos & Looker Studio *(IBM)*
+
+---
+
+### 🌱 Currently
+
+- 📊 Learning **Power BI**: data modeling, DAX, and interactive dashboards
+- 🛠️ Building **portfolio projects** that take real datasets from raw to insight
+- 🗄️ Sharpening my SQL and Pandas skills along the way
+
+> Projects will be added here as I finish them.
+
+---
+
+### 📫 Let's connect
+
+<div align="center">
+
+[![Email](https://img.shields.io/badge/Email-3fa7a0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahmustafaabdelsalam@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-mustafa-35aa81422)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fa7a0,50:2c5364,100:0f2027&height=100&section=footer" width="100%" />
+
+</div>
