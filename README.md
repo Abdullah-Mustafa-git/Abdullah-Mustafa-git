@@ -6,6 +6,7 @@
 
 📍 Cairo, Egypt &nbsp;·&nbsp; 🎓 CS Graduate, Ain Shams University &nbsp;·&nbsp; 🌍 Arabic (native) · English (advanced)
 
+🌐 **[Visit my portfolio site](https://abdullah-mustafa-git.github.io/Abdullah-Mustafa-git/)**
 </div>
 
 ---
@@ -104,6 +105,7 @@ My IBM Data Analyst capstone. I collected data through APIs and web scraping, cl
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=githubpages&logoColor=white)](https://abdullah-mustafa-git.github.io/Abdullah-Mustafa-git/)
 [![Email](https://img.shields.io/badge/Email-3fa7a0?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahmustafaabdelsalam@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-mustafa-35aa81422)
 
