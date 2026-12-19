@@ -75,6 +75,7 @@ dt{font:700 18px var(--head);color:var(--text)}
 dd{margin:0;color:var(--muted)}
 
 /* featured project */
+.projects{display:grid;gap:24px}
 .project{background:linear-gradient(135deg,rgba(44,83,100,.55),rgba(22,50,61,.55));border:1px solid rgba(63,167,160,.45);border-radius:14px;padding:34px}
 .project h3{font-size:30px;font-weight:700;margin-bottom:10px}
 .project p{margin:0 0 18px;max-width:60ch}
@@ -117,7 +118,7 @@ footer small{color:var(--muted)}
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#project">Project</a></li>
+      <li><a href="#project">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -130,7 +131,7 @@ footer small{color:var(--muted)}
       <h1>Abdullah Mustafa</h1>
       <p class="sub"><b>Data analyst</b> in Cairo. I turn messy data into answers people can trust.</p>
       <div class="btns">
-        <a class="btn main" href="#project">See my capstone project</a>
+        <a class="btn main" href="#project">See my projects</a>
         <a class="btn ghost" href="#contact">Get in touch</a>
       </div>
     </div>
@@ -188,13 +189,14 @@ footer small{color:var(--muted)}
 
   <section id="project">
     <div class="wrap">
-      <h2>Project</h2>
+      <h2>Projects</h2>
+      <div class="projects">
       <article class="project">
         <h3>Developer technology trends</h3>
         <p>My IBM Data Analyst capstone. It asks which technologies developers use today, which they want to learn next, and who they are.</p>
         <div class="tags"><span>Python</span><span>Excel</span><span>Looker Studio</span><span>Stack Overflow 2024 survey</span></div>
         <ul>
-          <li><b>Survey dashboard:</b> about 18,800 responses cleaned and explored in a three-tab Looker Studio report.</li>
+          <li><b>Survey dashboard:</b> about 18,600 responses cleaned and explored in a three-tab Looker Studio report.</li>
           <li><b>Language shift:</b> JavaScript and SQL lead, while TypeScript, Go and Rust rise in what developers want next.</li>
           <li><b>Databases:</b> PostgreSQL is first today and next year, with Redis moving to second.</li>
           <li><b>Job market:</b> postings and salaries collected with APIs and web scraping. Swift and Python pay the most on average.</li>
@@ -204,6 +206,21 @@ footer small{color:var(--muted)}
           <a class="btn ghost" href="https://github.com/Abdullah-Mustafa-git/IBM-data-analyst-capstone" target="_blank" rel="noopener">View the code</a>
         </div>
       </article>
+      <article class="project">
+        <h3>Bike buyers dashboard</h3>
+        <p>An Excel project on who buys a bike. I cleaned 1,000 customer records and built an interactive dashboard with pivot tables and slicers.</p>
+        <div class="tags"><span>Excel</span><span>Pivot tables</span><span>Slicers</span></div>
+        <ul>
+          <li><b>Cleaning:</b> removed 26 duplicate rows, spelled out coded values and added an age-range column.</li>
+          <li><b>Age:</b> 55.7% of customers aged 20 to 39 bought a bike, against 32.2% of those aged 60 and over.</li>
+          <li><b>Commute:</b> the 0 to 1 mile group has the most buyers, and buying drops sharply beyond 5 miles.</li>
+          <li><b>Income:</b> buyers earn slightly more on average ($57,963 against $54,875).</li>
+        </ul>
+        <div class="btns">
+          <a class="btn main" href="https://github.com/Abdullah-Mustafa-git/bike-buyers-excel-dashboard" target="_blank" rel="noopener">View the project</a>
+        </div>
+      </article>
+      </div>
     </div>
   </section>
 
@@ -238,7 +255,7 @@ footer small{color:var(--muted)}
     <h2>Have data that needs a clear answer?</h2>
     <div class="links">
       <a class="btn main" href="mailto:abdullahmustafaabdelsalam@gmail.com">Email me</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/abdullah-mustafa-35aa81422" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/abdullah-mustafa-35aa81422/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="https://github.com/Abdullah-Mustafa-git" target="_blank" rel="noopener">GitHub</a>
     </div>
     <small>© 2026 Abdullah Mustafa · Cairo, Egypt</small>
