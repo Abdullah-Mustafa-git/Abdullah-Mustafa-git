@@ -91,6 +91,18 @@ My IBM Data Analyst capstone. I collected data through APIs and web scraping, cl
 
 ---
 
+**[Bike Buyers Dashboard: Excel Analysis](https://github.com/Abdullah-Mustafa-git/bike-buyers-excel-dashboard)**
+
+An Excel project on who buys a bike. I cleaned 1,000 customer records (removing 26 duplicates), summarized them with pivot tables, and built an interactive dashboard with slicers.
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-2c5364?style=flat-square)
+![Slicers](https://img.shields.io/badge/Slicers-3fa7a0?style=flat-square)
+
+**Findings:** customers aged 20–39 and those commuting under 5 miles buy most often; buyers earn slightly more on average.
+
+---
+
 ### 🌱 Currently
 
 - 📊 Learning **Power BI**: data modeling, DAX, and interactive dashboards
