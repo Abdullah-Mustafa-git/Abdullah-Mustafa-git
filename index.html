@@ -75,14 +75,22 @@ dt{font:700 18px var(--head);color:var(--text)}
 dd{margin:0;color:var(--muted)}
 
 /* featured project */
-.projects{display:grid;gap:24px}
-.project{background:linear-gradient(135deg,rgba(44,83,100,.55),rgba(22,50,61,.55));border:1px solid rgba(63,167,160,.45);border-radius:14px;padding:34px}
-.project h3{font-size:30px;font-weight:700;margin-bottom:10px}
-.project p{margin:0 0 18px;max-width:60ch}
-.project ul{margin:0 0 26px;padding-left:20px;color:var(--muted)}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.project{display:flex;flex-direction:column;background:linear-gradient(135deg,rgba(44,83,100,.55),rgba(22,50,61,.55));border:1px solid rgba(63,167,160,.45);border-radius:14px;overflow:hidden}
+.shot{display:block;aspect-ratio:4/3;background:#0b1a20;border-bottom:1px solid rgba(63,167,160,.3);overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.project .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.project h3{font-size:24px;font-weight:700;margin-bottom:8px}
+.project p{margin:0 0 14px}
+.project ul{margin:0 0 18px;padding-left:20px;color:var(--muted)}
 .project li{margin-bottom:6px}
-.project li b{color:var(--text);font-weight:500}
-.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.project .btns{margin-top:auto}
+.project .btn{padding:10px 18px;font-size:15px}
+.project .kicker{font-size:14px;color:var(--teal);margin:0 0 6px}
+.project.wide{grid-column:1/-1;flex-direction:row}
+.project.wide .shot{flex:0 0 50%;aspect-ratio:auto;border-bottom:0;border-right:1px solid rgba(63,167,160,.3);background:#1F3A37;display:flex;align-items:center}
+.project.wide .shot img{height:auto;object-fit:contain}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .tags span{font-size:14px;padding:3px 12px;border:1px solid var(--line);border-radius:99px;color:var(--mist)}
 
 .job h3{font-size:20px;font-weight:700}
@@ -104,7 +112,10 @@ footer small{color:var(--muted)}
   .hero{grid-template-columns:1fr;padding:56px 0 48px;gap:40px}
   section>.wrap{grid-template-columns:1fr;gap:22px}
   dl.skills div{grid-template-columns:1fr;gap:4px}
-  .project{padding:24px}
+  .projects{grid-template-columns:1fr}
+  .project.wide{flex-direction:column}
+  .project.wide .shot{flex:none;aspect-ratio:16/9;border-right:0;border-bottom:1px solid rgba(63,167,160,.3)}
+  .project.wide .shot img{height:100%;object-fit:cover}
   nav ul{gap:18px}
 }
 @media (max-width:480px){.clean{grid-template-columns:1fr}.arrow{transform:rotate(90deg);justify-self:center}}
@@ -192,32 +203,46 @@ footer small{color:var(--muted)}
       <h2>Projects</h2>
       <div class="projects">
       <article class="project">
-        <h3>Developer technology trends</h3>
-        <p>My IBM Data Analyst capstone. It asks which technologies developers use today, which they want to learn next, and who they are.</p>
-        <div class="tags"><span>Python</span><span>Excel</span><span>Looker Studio</span><span>Stack Overflow 2024 survey</span></div>
-        <ul>
-          <li><b>Survey dashboard:</b> about 18,800 responses cleaned and explored in a three-tab Looker Studio report.</li>
-          <li><b>Language shift:</b> JavaScript and SQL lead, while TypeScript, Go and Rust rise in what developers want next.</li>
-          <li><b>Databases:</b> PostgreSQL is first today and next year, with Redis moving to second.</li>
-          <li><b>Job market:</b> postings and salaries collected with APIs and web scraping. Swift and Python pay the most on average.</li>
-        </ul>
-        <div class="btns">
-          <a class="btn main" href="https://datastudio.google.com/reporting/5dd14476-8607-4c01-9c05-dbb2dd55c58c" target="_blank" rel="noopener">Open the dashboard</a>
-          <a class="btn ghost" href="https://github.com/Abdullah-Mustafa-git/IBM-data-analyst-capstone" target="_blank" rel="noopener">View the code</a>
+        <a class="shot" href="https://datastudio.google.com/reporting/5dd14476-8607-4c01-9c05-dbb2dd55c58c" target="_blank" rel="noopener"><img src="images/capstone-dashboard.jpg" width="1200" height="902" loading="lazy" alt="Looker Studio dashboard of future technology trends: top languages, databases, platforms and web frameworks developers want to work with"></a>
+        <div class="body">
+          <h3>Developer technology trends</h3>
+          <p>Which technologies do developers use today, and which do they want next? My IBM Data Analyst capstone, using about 18,800 Stack Overflow 2024 survey responses.</p>
+          <ul>
+            <li>JavaScript and SQL lead, while TypeScript, Go and Rust rise in what developers want next.</li>
+            <li>PostgreSQL is the top database now and next year.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Excel</span><span>Looker Studio</span></div>
+          <div class="btns">
+            <a class="btn main" href="https://datastudio.google.com/reporting/5dd14476-8607-4c01-9c05-dbb2dd55c58c" target="_blank" rel="noopener">Open the dashboard</a>
+            <a class="btn ghost" href="https://github.com/Abdullah-Mustafa-git/IBM-data-analyst-capstone" target="_blank" rel="noopener">Code</a>
+          </div>
         </div>
       </article>
       <article class="project">
-        <h3>Bike buyers dashboard</h3>
-        <p>An Excel project on who buys a bike. I cleaned 1,000 customer records and built an interactive dashboard with pivot tables and slicers.</p>
-        <div class="tags"><span>Excel</span><span>Pivot tables</span><span>Slicers</span></div>
-        <ul>
-          <li><b>Cleaning:</b> removed 26 duplicate rows, spelled out coded values and added an age-range column.</li>
-          <li><b>Age:</b> 55.7% of customers aged 20 to 39 bought a bike, against 32.2% of those aged 60 and over.</li>
-          <li><b>Commute:</b> the 0 to 1 mile group has the most buyers, and buying drops sharply beyond 5 miles.</li>
-          <li><b>Income:</b> buyers earn slightly more on average ($57,963 against $54,875).</li>
-        </ul>
-        <div class="btns">
-          <a class="btn main" href="https://github.com/Abdullah-Mustafa-git/bike-buyers-excel-dashboard" target="_blank" rel="noopener">View the project</a>
+        <a class="shot" href="https://github.com/Abdullah-Mustafa-git/bike-buyers-excel-dashboard" target="_blank" rel="noopener"><img src="images/bike-dashboard.jpg" width="1052" height="782" loading="lazy" alt="Excel dashboard of bike buyers with slicers and charts for average income, age ranges and commute distance"></a>
+        <div class="body">
+          <h3>Bike buyers dashboard</h3>
+          <p>Who buys a bike? An Excel dashboard built from 1,000 cleaned customer records, with pivot tables and slicers. Data from Alex the Analyst’s Excel tutorial.</p>
+          <ul>
+            <li>55.7% of customers aged 20 to 39 bought a bike, against 32.2% of those 60 and over.</li>
+            <li>The 0 to 1 mile commute group has the most buyers.</li>
+          </ul>
+          <div class="tags"><span>Excel</span><span>Pivot tables</span><span>Slicers</span></div>
+          <div class="btns">
+            <a class="btn main" href="https://github.com/Abdullah-Mustafa-git/bike-buyers-excel-dashboard" target="_blank" rel="noopener">View the project</a>
+          </div>
+        </div>
+      </article>
+      <article class="project wide">
+        <a class="shot" href="https://github.com/Abdullah-Mustafa-git/data-jobs-power-bi-dashboard" target="_blank" rel="noopener"><img src="images/powerbi-dashboard.png" width="1100" height="622" loading="lazy" alt="Power BI Data Jobs Dashboard with job count, median salaries, job trends and a salary table"></a>
+        <div class="body">
+          <p class="kicker">Practice project</p>
+          <h3>Data jobs dashboard</h3>
+          <p>A Power BI report on about 479,000 data job postings from 2024, with a job title slicer and a drill-through page. Built while following Luke Barousse’s Power BI course, using his dataset.</p>
+          <div class="tags"><span>Power BI</span><span>Drill-through</span><span>Slicers</span></div>
+          <div class="btns">
+            <a class="btn main" href="https://github.com/Abdullah-Mustafa-git/data-jobs-power-bi-dashboard" target="_blank" rel="noopener">View the project</a>
+          </div>
         </div>
       </article>
       </div>
