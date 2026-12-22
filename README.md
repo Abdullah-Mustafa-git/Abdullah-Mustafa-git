@@ -103,6 +103,18 @@ An Excel project on who buys a bike. I cleaned 1,000 customer records (removing 
 
 ---
 
+**[Data Jobs Dashboard: Power BI](https://github.com/Abdullah-Mustafa-git/data-jobs-power-bi-dashboard)**
+
+A Power BI report on about 479,000 data job postings from 2024, with a job title slicer and a drill-through page for each title. Built while following Luke Barousse's Power BI course, using his dataset.
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Drill Through](https://img.shields.io/badge/Drill%20Through-2c5364?style=flat-square)
+![Slicers](https://img.shields.io/badge/Slicers-3fa7a0?style=flat-square)
+
+**Findings:** Data Engineer, Data Analyst and Data Scientist make up about 71% of postings, and the median Data Analyst salary in the data is $90K a year.
+
+---
+
 ### 🌱 Currently
 
 - 📊 Learning **Power BI**: data modeling, DAX, and interactive dashboards
