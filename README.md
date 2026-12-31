@@ -116,11 +116,7 @@ A Power BI report on about 479,000 data job postings from 2024, with a job title
 
 - 📊 Learning **data modeling in Power BI** (Microsoft, Coursera)
 - 🛠️ Building **portfolio projects** that take real datasets from raw to insight
-<<<<<<< HEAD
 - 🗄️ Practising SQL on LeetCode SQL 50
-=======
-- 🗄️ Sharpening my SQL and Python skills along the way
->>>>>>> c15aae9a573e966d951a50fa208bd5849ce4ecc8
 
 > More projects will be added here as I finish them.
 
