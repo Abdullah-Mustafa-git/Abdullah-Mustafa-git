@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:3fa7a0&height=170&section=header&text=Abdullah%20Mustafa&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Data%20Analyst&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:3fa7a0&height=170&section=header&text=Abdullah%20Mustafa&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Junior%20Data%20Analyst&descSize=18&descAlignY=60" width="100%" />
 
 **`raw data  →  clean  →  analyze  →  visualize  →  insight`**
 
@@ -13,15 +13,15 @@
 
 ### 👋 Hello
 
-I turn messy data into clear answers. I'm a Computer Science graduate with hands-on experience handling real operational data, now building a solid foundation in data analytics through **IBM** and **Microsoft** programs. I enjoy the unglamorous but important part of analysis: making data accurate, organised, and easy to understand.
+I turn messy data into clear answers. I'm a Computer Science graduate. At a textile company I tracked clothing stock and fabric bills in Excel and prepared Aramex and DHL order paperwork. I've completed the **IBM Data Analyst Professional Certificate**, and I'm now deepening my SQL and Power BI data modeling.
 
 ```python
 class Abdullah:
-    role       = "Data Analyst"
+    role       = "Junior Data Analyst"
     location   = "Cairo, Egypt"
     education  = "B.Sc. Computer Science, Ain Shams University"
-    toolkit    = ["Python", "SQL", "Excel", "Looker Studio", "IBM Cognos Analytics"]
-    learning   = ["Power BI", "DAX"]
+    toolkit    = ["Excel", "SQL", "Power BI", "Python", "Looker Studio", "IBM Cognos Analytics"]
+    learning   = ["Data Modeling", "DAX", "SQL practice"]
 
     def mission(self):
         return "Turn raw data into decisions people can trust"
@@ -49,11 +49,12 @@ class Abdullah:
 
 | | |
 |---|---|
-| 📊 **Analysis** | Pivot Tables, VLOOKUP, Data Validation, Charts & Operational Reports |
-| 🐍 **Python** | Pandas, NumPy, Matplotlib, REST APIs, Web Scraping, OOP |
-| 🗄️ **SQL** | Joins, Views, Functions, Stored Procedures, ACID Transactions |
-| 📈 **Visualization** | Power BI *(learning)*, IBM Cognos, Google Looker Studio |
-| ✅ **Quality** | Data validation, quality checking, accuracy under deadlines |
+| 📊 **Excel** | Pivot Tables, VLOOKUP, Data Validation, Charts, Dashboards with Slicers |
+| 🗄️ **SQL** | Joins, Aggregations, Subqueries, Views, Functions, Stored Procedures |
+| 📈 **Power BI** | Power Query, DAX, Drill-through, Slicers |
+| 🐍 **Python** | Pandas, NumPy, Matplotlib, REST APIs, Web Scraping |
+| 📉 **Visualization** | Looker Studio, IBM Cognos |
+| ✅ **Data quality** | Data cleaning, validation, duplicate removal |
 
 ---
 
@@ -61,19 +62,15 @@ class Abdullah:
 
 **Data Entry Assistant · ANNAH HARIRI** *(Textile)* &nbsp;|&nbsp; *Sep 2024 – Jan 2025*
 
-- Validated and managed large operational datasets for inventory and material records
-- Maintained product and supplier databases with strict confidentiality
-- Turned raw data into daily reports that supported logistics and workflow decisions
+- Tracked clothing stock in Excel, recording and maintaining inventory data
+- Recorded fabric bills in Excel to keep purchase records organised
+- Prepared Aramex and DHL order paperwork for outgoing shipments
 
 ---
 
 ### 🎓 Learning Path
 
-- 🏅 **IBM Data Analyst Professional Certificate**
-- 📗 Excel Basics for Data Analysis *(IBM)*
-- 🐍 Python for Data Science, AI & Development *(IBM)*
-- 🗃️ Databases and SQL for Data Science with Python *(IBM)*
-- 📊 Data Visualization and Dashboards with Excel, Cognos & Looker Studio *(IBM)*
+- 🏅 **[IBM Data Analyst Professional Certificate](https://coursera.org/share/4e67ada97929fc7aa10448972aa62d14)**: Excel, Python, SQL, Cognos and Looker Studio
 
 ---
 
@@ -99,7 +96,7 @@ An Excel project on who buys a bike. I cleaned 1,000 customer records (removing 
 ![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-2c5364?style=flat-square)
 ![Slicers](https://img.shields.io/badge/Slicers-3fa7a0?style=flat-square)
 
-**Findings:** customers aged 20–39 and those commuting under 5 miles buy most often; buyers earn slightly more on average.
+**Findings:** 55.7% of customers aged 20–39 and 53.4% of those commuting under 5 miles bought a bike; buyers earn slightly more on average.
 
 ---
 
@@ -117,9 +114,9 @@ A Power BI report on about 479,000 data job postings from 2024, with a job title
 
 ### 🌱 Currently
 
-- 📊 Learning **Power BI**: data modeling, DAX, and interactive dashboards
+- 📊 Learning **data modeling in Power BI** (Microsoft, Coursera)
 - 🛠️ Building **portfolio projects** that take real datasets from raw to insight
-- 🗄️ Sharpening my SQL and Pandas skills along the way
+- 🗄️ Practising SQL on LeetCode SQL 50
 
 > More projects will be added here as I finish them.
 
@@ -130,6 +127,7 @@ A Power BI report on about 479,000 data job postings from 2024, with a job title
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-2c5364?style=for-the-badge&logo=githubpages&logoColor=white)](https://abdullah-mustafa-git.github.io/Abdullah-Mustafa-git/)
+[![CV](https://img.shields.io/badge/Download%20CV-3fa7a0?style=for-the-badge)](https://abdullah-mustafa-git.github.io/Abdullah-Mustafa-git/Abdullah_Mustafa_CV.pdf)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahmustafaabdelsalam@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-mustafa-35aa81422)
 
